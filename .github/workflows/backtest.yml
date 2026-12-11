@@ -69,7 +69,7 @@ jobs:
           set +e
           start=$(date +%s)
           PYTHONPATH=/strategy python -m freqtrade backtesting --config "lab/${{ matrix.config }}.json" \
-            --strategy-path /strategy --strategy "${{ matrix.strategy }}" \
+            --strategy-path /strategy --strategy "${{ matrix.strategy }}" --datadir /data/binance \
             --timeframe "${{ matrix.timeframe }}" --timerange "${{ matrix.timerange }}" \
             --export trades --backtest-directory /results --cache none > /results/log.txt 2>&1
           code=$?
