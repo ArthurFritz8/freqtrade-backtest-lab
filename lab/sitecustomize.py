@@ -305,3 +305,55 @@ try:
         _sys5.meta_path.insert(0, _OfflineMarkets())
 except Exception:
     pass
+
+
+# Same offline market list one level lower, in ccxt itself, so it also works
+# with old Freqtrade versions run for old strategies (ADR-361).
+try:
+    import os as _os6
+
+    if _os6.environ.get("FT_MARKETS_FILE"):
+        import importlib.abc as _abc6
+        import importlib.util as _util6
+        import json as _json6
+        import sys as _sys6
+
+        def _offline_markets():
+            with open(_os6.environ["FT_MARKETS_FILE"], encoding="utf-8") as handle:
+                return _json6.load(handle)
+
+        class _OfflineCcxt(_abc6.MetaPathFinder):
+            targets = {"ccxt.base.exchange", "ccxt.async_support.base.exchange"}
+
+            def find_spec(self, name, path, target=None):
+                if name not in self.targets:
+                    return None
+                self.targets.discard(name)
+                if not self.targets:
+                    _sys6.meta_path.remove(self)
+                spec = _util6.find_spec(name)
+                if spec is None or spec.loader is None:
+                    return spec
+                original = spec.loader.exec_module
+                is_async = name.startswith("ccxt.async_support")
+
+                def exec_module(module):
+                    original(module)
+                    if is_async:
+
+                        async def load_markets(self, reload=False, params=None):
+                            return self.set_markets(_offline_markets())
+
+                    else:
+
+                        def load_markets(self, reload=False, params=None):
+                            return self.set_markets(_offline_markets())
+
+                    module.Exchange.load_markets = load_markets
+
+                spec.loader.exec_module = exec_module
+                return spec
+
+        _sys6.meta_path.insert(0, _OfflineCcxt())
+except Exception:
+    pass
