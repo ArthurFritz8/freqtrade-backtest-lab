@@ -1,0 +1,48 @@
+{
+ "fee": 0.0015,
+ "exit_pricing": {
+  "price_side": "other",
+  "use_order_book": true,
+  "order_book_top": 1
+ },
+ "tradable_balance_ratio": 0.99,
+ "datadir": "/data/histdata",
+ "dry_run": true,
+ "entry_pricing": {
+  "price_side": "other",
+  "use_order_book": true,
+  "order_book_top": 1
+ },
+ "exchange": {
+  "secret": "",
+  "pair_whitelist": [
+   "EURUSD/USDT",
+   "GBPUSD/USDT",
+   "USDJPY/USDT",
+   "AUDUSD/USDT",
+   "USDCAD/USDT",
+   "USDCHF/USDT",
+   "DXY/USDT"
+  ],
+  "name": "binance",
+  "key": "",
+  "pair_blacklist": []
+ },
+ "timeframe": "1h",
+ "pairlists": [
+  {
+   "method": "StaticPairList"
+  }
+ ],
+ "stake_amount": "unlimited",
+ "stake_currency": "USDT",
+ "trading_mode": "spot",
+ "max_open_trades": 7,
+ "internals": {
+  "process_throttle_secs": 5
+ },
+ "dataformat_ohlcv": "feather",
+ "user_data_dir": "/tmp/user_data",
+ "margin_mode": "",
+ "dry_run_wallet": 10000
+}

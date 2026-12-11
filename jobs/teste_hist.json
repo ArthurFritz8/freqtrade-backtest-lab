@@ -1,0 +1,44 @@
+[
+ {
+  "id": "VWAP__compl",
+  "strategy": "VWAP",
+  "repo": "davidzr/freqtrade-strategies",
+  "commit": "9623c1f3d8c7f60c8b411010fa26377e6ca99ab9",
+  "path": "strategies/VWAP/VWAP.py",
+  "arquivos": "strategies/VWAP/VWAP.py",
+  "timeframe": "5m",
+  "timerange": "20180101-20261201",
+  "config": "config_indices",
+  "dados": "histdata",
+  "mercados": "markets_histdata.json",
+  "pasta": "histdata"
+ },
+ {
+  "id": "NostalgiaForInfinityX8__compl",
+  "strategy": "NostalgiaForInfinityX8",
+  "repo": "iterativv/NostalgiaForInfinity",
+  "commit": "67ec9dc93c606edff05f55ea629ca90ce5c988e0",
+  "path": "NostalgiaForInfinityX8.py",
+  "arquivos": "NostalgiaForInfinityX8.py",
+  "timeframe": "5m",
+  "timerange": "20180101-20261201",
+  "config": "config_indices",
+  "dados": "histdata",
+  "mercados": "markets_histdata.json",
+  "pasta": "histdata"
+ },
+ {
+  "id": "Trump_LIM__compl",
+  "strategy": "Trump_LIM",
+  "repo": "djienne/YOUTUBE_STRATEGIES_FREQTRADE",
+  "commit": "31ba6ef01a27d119a00b3544125d0cc73d711a13",
+  "path": "Experiences/Trump_LIM/user_data/strategies/Trump_LIM.py",
+  "arquivos": "Experiences/Trump_LIM/user_data/strategies/Trump_LIM.py",
+  "timeframe": "1m",
+  "timerange": "20180101-20261201",
+  "config": "config_indices",
+  "dados": "histdata,histdata_1m",
+  "mercados": "markets_histdata.json",
+  "pasta": "histdata"
+ }
+]
