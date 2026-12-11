@@ -65,8 +65,11 @@ try:
 
         cls.fillna = fillna
 
-    _wrap(_pd.DataFrame)
-    _wrap(_pd.Series)
+    # Only where pandas dropped fillna(method=); older pandas implements
+    # ffill() through fillna(method=...) and the wrap would loop (ADR-361).
+    if int(_pd.__version__.split(".")[0]) >= 3:
+        _wrap(_pd.DataFrame)
+        _wrap(_pd.Series)
 except Exception:
     pass
 
@@ -146,6 +149,8 @@ except Exception:
 # the column (bool to int or object) and went on. Old strategies rely on that,
 # so restore the old widening (ADR-359).
 try:
+    import inspect as _inspect
+
     from pandas.core.internals import blocks as _blocks
 
     _coerce = _blocks.Block.coerce_to_target_dtype
@@ -153,7 +158,9 @@ try:
     def coerce_to_target_dtype(self, other, raise_on_upcast=False):
         return _coerce(self, other, raise_on_upcast=False)
 
-    _blocks.Block.coerce_to_target_dtype = coerce_to_target_dtype
+    # Older pandas has no raise_on_upcast and already widens (ADR-361).
+    if "raise_on_upcast" in _inspect.signature(_coerce).parameters:
+        _blocks.Block.coerce_to_target_dtype = coerce_to_target_dtype
 except Exception:
     pass
 

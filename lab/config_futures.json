@@ -6,7 +6,6 @@
   "order_book_top": 1
  },
  "tradable_balance_ratio": 0.99,
- "fiat_display_currency": "",
  "datadir": "/data/binance",
  "dry_run": true,
  "entry_pricing": {

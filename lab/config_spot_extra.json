@@ -6,7 +6,6 @@
   "order_book_top": 1
  },
  "tradable_balance_ratio": 0.99,
- "fiat_display_currency": "",
  "datadir": "/data/binance",
  "dry_run": true,
  "entry_pricing": {
@@ -47,6 +46,5 @@
  },
  "dataformat_ohlcv": "feather",
  "user_data_dir": "/tmp/user_data",
- "margin_mode": "",
  "dry_run_wallet": 10000
 }
