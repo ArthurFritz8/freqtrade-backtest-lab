@@ -22,7 +22,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - id: read
-        run: echo "matrix=$(jq -c '{include: .}' "jobs/${{ inputs.lote }}.json")" >> "$GITHUB_OUTPUT"
+        run: |
+          echo "matrix=$(jq -c '{include: .}' "jobs/${{ inputs.lote }}.json")" >> "$GITHUB_OUTPUT"
 
   run:
     needs: plan
