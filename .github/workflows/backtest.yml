@@ -36,6 +36,9 @@ jobs:
     container:
       image: freqtradeorg/freqtrade:2026.11
       options: --user root
+    env:
+      # Freqtrade and its libraries live in the image user's site folder.
+      PYTHONUSERBASE: /home/ftuser/.local
     steps:
       - uses: actions/checkout@v4
       - name: Ambiente
@@ -65,7 +68,7 @@ jobs:
           mkdir -p /tmp/user_data /results
           set +e
           start=$(date +%s)
-          PYTHONPATH=/strategy freqtrade backtesting --config "lab/${{ matrix.config }}.json" \
+          PYTHONPATH=/strategy python -m freqtrade backtesting --config "lab/${{ matrix.config }}.json" \
             --strategy-path /strategy --strategy "${{ matrix.strategy }}" \
             --timeframe "${{ matrix.timeframe }}" --timerange "${{ matrix.timerange }}" \
             --export trades --backtest-directory /results --cache none > /results/log.txt 2>&1
