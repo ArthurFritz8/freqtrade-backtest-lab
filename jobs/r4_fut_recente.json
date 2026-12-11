@@ -9,7 +9,7 @@
   "timeframe": "3m",
   "timerange": "20250301-20261201",
   "config": "config_futures",
-  "dados": "futures,extra"
+  "dados": "futures,extra_fut"
  },
  {
   "id": "AlexDivergenceV6__rec",
@@ -45,7 +45,7 @@
   "timeframe": "1m",
   "timerange": "20250301-20261201",
   "config": "config_futures",
-  "dados": "futures,extra"
+  "dados": "futures,extra_fut"
  },
  {
   "id": "BinHV27_short__rec",
@@ -141,7 +141,7 @@
   "timeframe": "1m",
   "timerange": "20250301-20261201",
   "config": "config_futures",
-  "dados": "futures,extra"
+  "dados": "futures,extra_fut"
  },
  {
   "id": "grid__rec",
@@ -153,7 +153,7 @@
   "timeframe": "1m",
   "timerange": "20250301-20261201",
   "config": "config_futures",
-  "dados": "futures,extra"
+  "dados": "futures,extra_fut"
  },
  {
   "id": "HMMv3__rec",
@@ -177,7 +177,7 @@
   "timeframe": "1m",
   "timerange": "20250301-20261201",
   "config": "config_futures",
-  "dados": "futures,extra"
+  "dados": "futures,extra_fut"
  },
  {
   "id": "momentum_tf_divergence__rec",
@@ -189,7 +189,7 @@
   "timeframe": "1m",
   "timerange": "20250301-20261201",
   "config": "config_futures",
-  "dados": "futures,extra"
+  "dados": "futures,extra_fut"
  },
  {
   "id": "multi_rsi_degen__rec",
@@ -201,7 +201,7 @@
   "timeframe": "1m",
   "timerange": "20250301-20261201",
   "config": "config_futures",
-  "dados": "futures,extra"
+  "dados": "futures,extra_fut"
  },
  {
   "id": "multiple_tf_rsi__rec",
@@ -213,7 +213,7 @@
   "timeframe": "1m",
   "timerange": "20250301-20261201",
   "config": "config_futures",
-  "dados": "futures,extra"
+  "dados": "futures,extra_fut"
  },
  {
   "id": "NOTankAi_15_ali__rec",
@@ -249,7 +249,7 @@
   "timeframe": "1m",
   "timerange": "20250301-20261201",
   "config": "config_futures",
-  "dados": "futures,extra"
+  "dados": "futures,extra_fut"
  },
  {
   "id": "ToTheMoon__rec",
@@ -273,6 +273,6 @@
   "timeframe": "1m",
   "timerange": "20250301-20261201",
   "config": "config_futures",
-  "dados": "futures,extra"
+  "dados": "futures,extra_fut"
  }
 ]
