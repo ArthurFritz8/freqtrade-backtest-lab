@@ -1,0 +1,110 @@
+[
+ {
+  "id": "FFTAdaptiveCycle__a2018",
+  "strategy": "FFTAdaptiveCycle",
+  "repo": "TheoBrigitte/freqtrade",
+  "commit": "c9def379b1036064d592c3a0518a07811f5a9a76",
+  "path": "strategies/Alex/FFT_AdaptiveCycle_v1.py",
+  "arquivos": "strategies/Alex/FFT_AdaptiveCycle_v1.py",
+  "timeframe": "5m",
+  "timerange": "20180101-20190101",
+  "config": "config_futures",
+  "dados": "futures"
+ },
+ {
+  "id": "FFTAdaptiveCycle__a2019",
+  "strategy": "FFTAdaptiveCycle",
+  "repo": "TheoBrigitte/freqtrade",
+  "commit": "c9def379b1036064d592c3a0518a07811f5a9a76",
+  "path": "strategies/Alex/FFT_AdaptiveCycle_v1.py",
+  "arquivos": "strategies/Alex/FFT_AdaptiveCycle_v1.py",
+  "timeframe": "5m",
+  "timerange": "20190101-20200101",
+  "config": "config_futures",
+  "dados": "futures"
+ },
+ {
+  "id": "FFTAdaptiveCycle__a2020",
+  "strategy": "FFTAdaptiveCycle",
+  "repo": "TheoBrigitte/freqtrade",
+  "commit": "c9def379b1036064d592c3a0518a07811f5a9a76",
+  "path": "strategies/Alex/FFT_AdaptiveCycle_v1.py",
+  "arquivos": "strategies/Alex/FFT_AdaptiveCycle_v1.py",
+  "timeframe": "5m",
+  "timerange": "20200101-20210101",
+  "config": "config_futures",
+  "dados": "futures"
+ },
+ {
+  "id": "FFTAdaptiveCycle__a2021",
+  "strategy": "FFTAdaptiveCycle",
+  "repo": "TheoBrigitte/freqtrade",
+  "commit": "c9def379b1036064d592c3a0518a07811f5a9a76",
+  "path": "strategies/Alex/FFT_AdaptiveCycle_v1.py",
+  "arquivos": "strategies/Alex/FFT_AdaptiveCycle_v1.py",
+  "timeframe": "5m",
+  "timerange": "20210101-20220101",
+  "config": "config_futures",
+  "dados": "futures"
+ },
+ {
+  "id": "FFTAdaptiveCycle__a2022",
+  "strategy": "FFTAdaptiveCycle",
+  "repo": "TheoBrigitte/freqtrade",
+  "commit": "c9def379b1036064d592c3a0518a07811f5a9a76",
+  "path": "strategies/Alex/FFT_AdaptiveCycle_v1.py",
+  "arquivos": "strategies/Alex/FFT_AdaptiveCycle_v1.py",
+  "timeframe": "5m",
+  "timerange": "20220101-20230101",
+  "config": "config_futures",
+  "dados": "futures"
+ },
+ {
+  "id": "FFTAdaptiveCycle__a2023",
+  "strategy": "FFTAdaptiveCycle",
+  "repo": "TheoBrigitte/freqtrade",
+  "commit": "c9def379b1036064d592c3a0518a07811f5a9a76",
+  "path": "strategies/Alex/FFT_AdaptiveCycle_v1.py",
+  "arquivos": "strategies/Alex/FFT_AdaptiveCycle_v1.py",
+  "timeframe": "5m",
+  "timerange": "20230101-20240101",
+  "config": "config_futures",
+  "dados": "futures"
+ },
+ {
+  "id": "FFTAdaptiveCycle__a2024",
+  "strategy": "FFTAdaptiveCycle",
+  "repo": "TheoBrigitte/freqtrade",
+  "commit": "c9def379b1036064d592c3a0518a07811f5a9a76",
+  "path": "strategies/Alex/FFT_AdaptiveCycle_v1.py",
+  "arquivos": "strategies/Alex/FFT_AdaptiveCycle_v1.py",
+  "timeframe": "5m",
+  "timerange": "20240101-20250101",
+  "config": "config_futures",
+  "dados": "futures"
+ },
+ {
+  "id": "FFTAdaptiveCycle__a2025",
+  "strategy": "FFTAdaptiveCycle",
+  "repo": "TheoBrigitte/freqtrade",
+  "commit": "c9def379b1036064d592c3a0518a07811f5a9a76",
+  "path": "strategies/Alex/FFT_AdaptiveCycle_v1.py",
+  "arquivos": "strategies/Alex/FFT_AdaptiveCycle_v1.py",
+  "timeframe": "5m",
+  "timerange": "20250101-20260101",
+  "config": "config_futures",
+  "dados": "futures"
+ },
+ {
+  "id": "FFTAdaptiveCycle__a2026",
+  "strategy": "FFTAdaptiveCycle",
+  "repo": "TheoBrigitte/freqtrade",
+  "commit": "c9def379b1036064d592c3a0518a07811f5a9a76",
+  "path": "strategies/Alex/FFT_AdaptiveCycle_v1.py",
+  "arquivos": "strategies/Alex/FFT_AdaptiveCycle_v1.py",
+  "timeframe": "5m",
+  "timerange": "20260101-20261201",
+  "config": "config_futures",
+  "dados": "futures"
+ }
+]
