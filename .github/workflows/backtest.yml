@@ -49,12 +49,14 @@ jobs:
           cp -r lab/skopt "$SITE/"
       - name: Dados e estratégia
         env:
-          DATA_URL: ${{ github.server_url }}/${{ github.repository }}/releases/download/dados-v1/${{ matrix.dados }}.zip
+          DATA_URL: ${{ github.server_url }}/${{ github.repository }}/releases/download/dados-v1/
+          DATA_FILES: ${{ matrix.dados }}
         run: |
           python - <<'PY'
           import os, urllib.request, zipfile, io, pathlib
-          data = urllib.request.urlopen(os.environ["DATA_URL"]).read()
-          zipfile.ZipFile(io.BytesIO(data)).extractall("/data")
+          for part in os.environ["DATA_FILES"].split(","):
+              data = urllib.request.urlopen(os.environ["DATA_URL"] + part + ".zip").read()
+              zipfile.ZipFile(io.BytesIO(data)).extractall("/data")
           raw = "https://raw.githubusercontent.com/${{ matrix.repo }}/${{ matrix.commit }}/"
           folder = pathlib.Path("/strategy"); folder.mkdir()
           for path in "${{ matrix.arquivos }}".split(","):
