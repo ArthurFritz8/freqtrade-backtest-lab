@@ -1,0 +1,78 @@
+# Runs a batch of Freqtrade backtests listed in jobs/<lote>.json.
+# Each job fetches one public strategy from its original repository at a
+# pinned commit, the market data from this repository's release, and runs
+# without any key or account. Results are uploaded as artifacts.
+name: backtest
+
+on:
+  workflow_dispatch:
+    inputs:
+      lote:
+        description: "Nome do arquivo em jobs/ (sem .json)"
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.read.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: read
+        run: echo "matrix=$(jq -c '{include: .}' "jobs/${{ inputs.lote }}.json")" >> "$GITHUB_OUTPUT"
+
+  run:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix: ${{ fromJson(needs.plan.outputs.matrix) }}
+    container:
+      image: freqtradeorg/freqtrade:2026.11
+      options: --user root
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ambiente
+        run: |
+          pip install --no-cache-dir finta==1.3 ta==0.11.0 arrow cachetools lightgbm xgboost catboost statsmodels pmdarima ephem || true
+          SITE=$(python -c "import site; print(site.getsitepackages()[0])")
+          cp lab/sitecustomize.py "$SITE/"
+          cp -r lab/skopt "$SITE/"
+      - name: Dados e estratégia
+        env:
+          DATA_URL: ${{ github.server_url }}/${{ github.repository }}/releases/download/dados-v1/${{ matrix.dados }}.zip
+        run: |
+          python - <<'PY'
+          import os, urllib.request, zipfile, io, pathlib
+          data = urllib.request.urlopen(os.environ["DATA_URL"]).read()
+          zipfile.ZipFile(io.BytesIO(data)).extractall("/data")
+          raw = "https://raw.githubusercontent.com/${{ matrix.repo }}/${{ matrix.commit }}/"
+          folder = pathlib.Path("/strategy"); folder.mkdir()
+          for path in "${{ matrix.arquivos }}".split(","):
+              name = "${{ matrix.strategy }}.py" if path == "${{ matrix.path }}" else pathlib.Path(path).name
+              (folder / name).write_bytes(urllib.request.urlopen(raw + path).read())
+          PY
+      - name: Backtest
+        env:
+          FT_MARKETS_FILE: lab/markets_binance.json
+        run: |
+          mkdir -p /tmp/user_data /results
+          set +e
+          start=$(date +%s)
+          PYTHONPATH=/strategy freqtrade backtesting --config "lab/${{ matrix.config }}.json" \
+            --strategy-path /strategy --strategy "${{ matrix.strategy }}" \
+            --timeframe "${{ matrix.timeframe }}" --timerange "${{ matrix.timerange }}" \
+            --export trades --backtest-directory /results --cache none > /results/log.txt 2>&1
+          code=$?
+          echo "{\"code\": $code, \"seconds\": $(( $(date +%s) - start ))}" > /results/status.json
+          tail -5 /results/log.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.id }}
+          path: /results
+          retention-days: 30

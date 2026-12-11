@@ -1,0 +1,26 @@
+[
+ {
+  "id": "NostalgiaForInfinityX8__rec",
+  "strategy": "NostalgiaForInfinityX8",
+  "repo": "iterativv/NostalgiaForInfinity",
+  "commit": "67ec9dc93c606edff05f55ea629ca90ce5c988e0",
+  "path": "NostalgiaForInfinityX8.py",
+  "arquivos": "NostalgiaForInfinityX8.py",
+  "timeframe": "5m",
+  "timerange": "20250301-20261201",
+  "config": "config_spot",
+  "dados": "spot"
+ },
+ {
+  "id": "custom_sell__rec",
+  "strategy": "custom_sell",
+  "repo": "davidzr/freqtrade-strategies",
+  "commit": "9623c1f3d8c7f60c8b411010fa26377e6ca99ab9",
+  "path": "strategies/custom_sell/custom_sell.py",
+  "arquivos": "strategies/custom_sell/custom_sell.py",
+  "timeframe": "5m",
+  "timerange": "20250301-20261201",
+  "config": "config_spot",
+  "dados": "spot"
+ }
+]

@@ -1,0 +1,52 @@
+{
+ "fee": 0.0015,
+ "exit_pricing": {
+  "price_side": "other",
+  "use_order_book": true,
+  "order_book_top": 1
+ },
+ "tradable_balance_ratio": 0.99,
+ "fiat_display_currency": "",
+ "datadir": "/data/binance",
+ "dry_run": true,
+ "entry_pricing": {
+  "price_side": "other",
+  "use_order_book": true,
+  "order_book_top": 1
+ },
+ "exchange": {
+  "secret": "",
+  "pair_whitelist": [
+   "BTC/USDT:USDT",
+   "ETH/USDT:USDT",
+   "SOL/USDT:USDT",
+   "XRP/USDT:USDT",
+   "BNB/USDT:USDT",
+   "DOGE/USDT:USDT",
+   "ADA/USDT:USDT",
+   "AVAX/USDT:USDT",
+   "LINK/USDT:USDT",
+   "LTC/USDT:USDT"
+  ],
+  "name": "binance",
+  "key": "",
+  "pair_blacklist": []
+ },
+ "timeframe": "1h",
+ "pairlists": [
+  {
+   "method": "StaticPairList"
+  }
+ ],
+ "stake_amount": "unlimited",
+ "stake_currency": "USDT",
+ "trading_mode": "futures",
+ "max_open_trades": 10,
+ "internals": {
+  "process_throttle_secs": 5
+ },
+ "dataformat_ohlcv": "feather",
+ "user_data_dir": "/tmp/user_data",
+ "margin_mode": "isolated",
+ "dry_run_wallet": 10000
+}
