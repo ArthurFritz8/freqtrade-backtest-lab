@@ -87,6 +87,9 @@ def _candles(coin: str, start: str, end: str, warm_minutes: int):
     ts = pd.to_datetime(df["date"], utc=True)
     begin = pd.Timestamp(start, tz="UTC")
     stop = pd.Timestamp(end, tz="UTC")
+    # Coins listed after ``start`` (SOL, DOT...) begin once the warmup fits.
+    first = ts.min().floor("min")
+    begin = max(begin, first + pd.Timedelta(minutes=warm_minutes))
     lead = begin - pd.Timedelta(minutes=warm_minutes)
     ms = ts.astype("datetime64[ns, UTC]").astype("int64") // 10**6
     arr = np.column_stack(
