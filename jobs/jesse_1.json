@@ -1,0 +1,342 @@
+[
+ {
+  "id": "recente__MAGen__15m",
+  "cls": "MAGen",
+  "source": "/repos/jesse-ai_example-strategies/MAGen",
+  "timeframe": "15m",
+  "start": "2023-06-01",
+  "end": "2026-12-01",
+  "coins": "BTC,ETH,SOL,XRP,BNB,DOGE,ADA,AVAX,LINK,LTC",
+  "dados": "extra"
+ },
+ {
+  "id": "recente__emacounter__15m",
+  "cls": "emacounter",
+  "source": "/repos/ysdede_jesse_strategies/playground/position-sizing/balancer-and-plot/strategies/emacounter",
+  "timeframe": "15m",
+  "start": "2023-06-01",
+  "end": "2026-12-01",
+  "coins": "BTC,ETH,SOL,XRP,BNB,DOGE,ADA,AVAX,LINK,LTC",
+  "dados": "extra"
+ },
+ {
+  "id": "recente__EmaExitEmaEth__15m",
+  "cls": "EmaExitEmaEth",
+  "source": "/repos/ysdede_jesse_strategies/playground/position-sizing/balancer-and-plot/strategies/EmaExitEmaEth",
+  "timeframe": "15m",
+  "start": "2023-06-01",
+  "end": "2026-12-01",
+  "coins": "BTC,ETH,SOL,XRP,BNB,DOGE,ADA,AVAX,LINK,LTC",
+  "dados": "extra"
+ },
+ {
+  "id": "recente__EmaExitEmaEth__1h",
+  "cls": "EmaExitEmaEth",
+  "source": "/repos/ysdede_jesse_strategies/playground/position-sizing/balancer-and-plot/strategies/EmaExitEmaEth",
+  "timeframe": "1h",
+  "start": "2023-06-01",
+  "end": "2026-12-01",
+  "coins": "BTC,ETH,SOL,XRP,BNB,DOGE,ADA,AVAX,LINK,LTC",
+  "dados": "extra"
+ },
+ {
+  "id": "recente__emafilter__15m",
+  "cls": "emafilter",
+  "source": "/repos/ysdede_jesse_strategies/playground/position-sizing/balancer-and-plot/strategies/emafilter",
+  "timeframe": "15m",
+  "start": "2023-06-01",
+  "end": "2026-12-01",
+  "coins": "BTC,ETH,SOL,XRP,BNB,DOGE,ADA,AVAX,LINK,LTC",
+  "dados": "extra"
+ },
+ {
+  "id": "recente__emafilter__1h",
+  "cls": "emafilter",
+  "source": "/repos/ysdede_jesse_strategies/playground/position-sizing/balancer-and-plot/strategies/emafilter",
+  "timeframe": "1h",
+  "start": "2023-06-01",
+  "end": "2026-12-01",
+  "coins": "BTC,ETH,SOL,XRP,BNB,DOGE,ADA,AVAX,LINK,LTC",
+  "dados": "extra"
+ },
+ {
+  "id": "recente__emafilter__4h",
+  "cls": "emafilter",
+  "source": "/repos/ysdede_jesse_strategies/playground/position-sizing/balancer-and-plot/strategies/emafilter",
+  "timeframe": "4h",
+  "start": "2023-06-01",
+  "end": "2026-12-01",
+  "coins": "BTC,ETH,SOL,XRP,BNB,DOGE,ADA,AVAX,LINK,LTC",
+  "dados": "extra"
+ },
+ {
+  "id": "recente__emafilter__1D",
+  "cls": "emafilter",
+  "source": "/repos/ysdede_jesse_strategies/playground/position-sizing/balancer-and-plot/strategies/emafilter",
+  "timeframe": "1D",
+  "start": "2023-06-01",
+  "end": "2026-12-01",
+  "coins": "BTC,ETH,SOL,XRP,BNB,DOGE,ADA,AVAX,LINK,LTC",
+  "dados": "extra"
+ },
+ {
+  "id": "recente__emafilterBalance__15m",
+  "cls": "emafilterBalance",
+  "source": "/repos/ysdede_jesse_strategies/playground/position-sizing/balancer-and-plot/strategies/emafilterBalance",
+  "timeframe": "15m",
+  "start": "2023-06-01",
+  "end": "2026-12-01",
+  "coins": "BTC,ETH,SOL,XRP,BNB,DOGE,ADA,AVAX,LINK,LTC",
+  "dados": "extra"
+ },
+ {
+  "id": "recente__emafilterBalance__1h",
+  "cls": "emafilterBalance",
+  "source": "/repos/ysdede_jesse_strategies/playground/position-sizing/balancer-and-plot/strategies/emafilterBalance",
+  "timeframe": "1h",
+  "start": "2023-06-01",
+  "end": "2026-12-01",
+  "coins": "BTC,ETH,SOL,XRP,BNB,DOGE,ADA,AVAX,LINK,LTC",
+  "dados": "extra"
+ },
+ {
+  "id": "recente__emafilterBalance__4h",
+  "cls": "emafilterBalance",
+  "source": "/repos/ysdede_jesse_strategies/playground/position-sizing/balancer-and-plot/strategies/emafilterBalance",
+  "timeframe": "4h",
+  "start": "2023-06-01",
+  "end": "2026-12-01",
+  "coins": "BTC,ETH,SOL,XRP,BNB,DOGE,ADA,AVAX,LINK,LTC",
+  "dados": "extra"
+ },
+ {
+  "id": "recente__emafilterBalance__1D",
+  "cls": "emafilterBalance",
+  "source": "/repos/ysdede_jesse_strategies/playground/position-sizing/balancer-and-plot/strategies/emafilterBalance",
+  "timeframe": "1D",
+  "start": "2023-06-01",
+  "end": "2026-12-01",
+  "coins": "BTC,ETH,SOL,XRP,BNB,DOGE,ADA,AVAX,LINK,LTC",
+  "dados": "extra"
+ },
+ {
+  "id": "recente__emasharpe2__15m",
+  "cls": "emasharpe2",
+  "source": "/repos/ysdede_jesse_strategies/playground/position-sizing/balancer-and-plot/strategies/emasharpe2",
+  "timeframe": "15m",
+  "start": "2023-06-01",
+  "end": "2026-12-01",
+  "coins": "BTC,ETH,SOL,XRP,BNB,DOGE,ADA,AVAX,LINK,LTC",
+  "dados": "extra"
+ },
+ {
+  "id": "recente__emasharpe2__1h",
+  "cls": "emasharpe2",
+  "source": "/repos/ysdede_jesse_strategies/playground/position-sizing/balancer-and-plot/strategies/emasharpe2",
+  "timeframe": "1h",
+  "start": "2023-06-01",
+  "end": "2026-12-01",
+  "coins": "BTC,ETH,SOL,XRP,BNB,DOGE,ADA,AVAX,LINK,LTC",
+  "dados": "extra"
+ },
+ {
+  "id": "recente__emasharpe2__4h",
+  "cls": "emasharpe2",
+  "source": "/repos/ysdede_jesse_strategies/playground/position-sizing/balancer-and-plot/strategies/emasharpe2",
+  "timeframe": "4h",
+  "start": "2023-06-01",
+  "end": "2026-12-01",
+  "coins": "BTC,ETH,SOL,XRP,BNB,DOGE,ADA,AVAX,LINK,LTC",
+  "dados": "extra"
+ },
+ {
+  "id": "recente__emasharpe2__1D",
+  "cls": "emasharpe2",
+  "source": "/repos/ysdede_jesse_strategies/playground/position-sizing/balancer-and-plot/strategies/emasharpe2",
+  "timeframe": "1D",
+  "start": "2023-06-01",
+  "end": "2026-12-01",
+  "coins": "BTC,ETH,SOL,XRP,BNB,DOGE,ADA,AVAX,LINK,LTC",
+  "dados": "extra"
+ },
+ {
+  "id": "recente__SMACrossover2__15m",
+  "cls": "SMACrossover2",
+  "source": "/repos/ysdede_jesse_strategies/playground/position-sizing/balancer-and-plot/strategies/SMACrossover2",
+  "timeframe": "15m",
+  "start": "2023-06-01",
+  "end": "2026-12-01",
+  "coins": "BTC,ETH,SOL,XRP,BNB,DOGE,ADA,AVAX,LINK,LTC",
+  "dados": "extra"
+ },
+ {
+  "id": "recente__SMACrossover2__1h",
+  "cls": "SMACrossover2",
+  "source": "/repos/ysdede_jesse_strategies/playground/position-sizing/balancer-and-plot/strategies/SMACrossover2",
+  "timeframe": "1h",
+  "start": "2023-06-01",
+  "end": "2026-12-01",
+  "coins": "BTC,ETH,SOL,XRP,BNB,DOGE,ADA,AVAX,LINK,LTC",
+  "dados": "extra"
+ },
+ {
+  "id": "recente__SMACrossover2__4h",
+  "cls": "SMACrossover2",
+  "source": "/repos/ysdede_jesse_strategies/playground/position-sizing/balancer-and-plot/strategies/SMACrossover2",
+  "timeframe": "4h",
+  "start": "2023-06-01",
+  "end": "2026-12-01",
+  "coins": "BTC,ETH,SOL,XRP,BNB,DOGE,ADA,AVAX,LINK,LTC",
+  "dados": "extra"
+ },
+ {
+  "id": "recente__SMACrossover2__1D",
+  "cls": "SMACrossover2",
+  "source": "/repos/ysdede_jesse_strategies/playground/position-sizing/balancer-and-plot/strategies/SMACrossover2",
+  "timeframe": "1D",
+  "start": "2023-06-01",
+  "end": "2026-12-01",
+  "coins": "BTC,ETH,SOL,XRP,BNB,DOGE,ADA,AVAX,LINK,LTC",
+  "dados": "extra"
+ },
+ {
+  "id": "recente__wtewohp2chophp1__15m",
+  "cls": "wtewohp2chophp1",
+  "source": "/repos/ysdede_jesse_strategies/playground/position-sizing/balancer-and-plot/strategies/wtewohp2chophp1",
+  "timeframe": "15m",
+  "start": "2023-06-01",
+  "end": "2026-12-01",
+  "coins": "BTC,ETH,SOL,XRP,BNB,DOGE,ADA,AVAX,LINK,LTC",
+  "dados": "extra"
+ },
+ {
+  "id": "recente__wtewohp2chophp1__1h",
+  "cls": "wtewohp2chophp1",
+  "source": "/repos/ysdede_jesse_strategies/playground/position-sizing/balancer-and-plot/strategies/wtewohp2chophp1",
+  "timeframe": "1h",
+  "start": "2023-06-01",
+  "end": "2026-12-01",
+  "coins": "BTC,ETH,SOL,XRP,BNB,DOGE,ADA,AVAX,LINK,LTC",
+  "dados": "extra"
+ },
+ {
+  "id": "recente__wtewohp2chophp1__4h",
+  "cls": "wtewohp2chophp1",
+  "source": "/repos/ysdede_jesse_strategies/playground/position-sizing/balancer-and-plot/strategies/wtewohp2chophp1",
+  "timeframe": "4h",
+  "start": "2023-06-01",
+  "end": "2026-12-01",
+  "coins": "BTC,ETH,SOL,XRP,BNB,DOGE,ADA,AVAX,LINK,LTC",
+  "dados": "extra"
+ },
+ {
+  "id": "recente__wtewohp2chophp1__1D",
+  "cls": "wtewohp2chophp1",
+  "source": "/repos/ysdede_jesse_strategies/playground/position-sizing/balancer-and-plot/strategies/wtewohp2chophp1",
+  "timeframe": "1D",
+  "start": "2023-06-01",
+  "end": "2026-12-01",
+  "coins": "BTC,ETH,SOL,XRP,BNB,DOGE,ADA,AVAX,LINK,LTC",
+  "dados": "extra"
+ },
+ {
+  "id": "completo__MongeYokohama__15m",
+  "cls": "MongeYokohama",
+  "source": "/repos/gabrielweich_jesse-strategies/MongeYokohama",
+  "timeframe": "15m",
+  "start": "2018-01-01",
+  "end": "2026-12-01",
+  "coins": "BTC,ETH,SOL,XRP,BNB,DOGE,ADA,AVAX,LINK,LTC",
+  "dados": "extra"
+ },
+ {
+  "id": "completo__MongeYokohama__1D",
+  "cls": "MongeYokohama",
+  "source": "/repos/gabrielweich_jesse-strategies/MongeYokohama",
+  "timeframe": "1D",
+  "start": "2018-01-01",
+  "end": "2026-12-01",
+  "coins": "BTC,ETH,SOL,XRP,BNB,DOGE,ADA,AVAX,LINK,LTC",
+  "dados": "extra"
+ },
+ {
+  "id": "completo__SMACrossover__4h",
+  "cls": "SMACrossover",
+  "source": "/repos/jesse-ai_example-strategies/example-strategies-master/SMACrossover",
+  "timeframe": "4h",
+  "start": "2018-01-01",
+  "end": "2026-12-01",
+  "coins": "BTC,ETH,SOL,XRP,BNB,DOGE,ADA,AVAX,LINK,LTC",
+  "dados": "extra"
+ },
+ {
+  "id": "completo__SMACrossover_baf67f__4h",
+  "cls": "SMACrossover",
+  "source": "/repos/jesse-ai_example-strategies/SMACrossover",
+  "timeframe": "4h",
+  "start": "2018-01-01",
+  "end": "2026-12-01",
+  "coins": "BTC,ETH,SOL,XRP,BNB,DOGE,ADA,AVAX,LINK,LTC",
+  "dados": "extra"
+ },
+ {
+  "id": "completo__emasharpe__1D",
+  "cls": "emasharpe",
+  "source": "/repos/ysdede_jesse_strategies/playground/position-sizing/balancer/strategies/emasharpe",
+  "timeframe": "1D",
+  "start": "2018-01-01",
+  "end": "2026-12-01",
+  "coins": "BTC,ETH,SOL,XRP,BNB,DOGE,ADA,AVAX,LINK,LTC",
+  "dados": "extra"
+ },
+ {
+  "id": "moedas__MongeYokohama__15m",
+  "cls": "MongeYokohama",
+  "source": "/repos/gabrielweich_jesse-strategies/MongeYokohama",
+  "timeframe": "15m",
+  "start": "2018-01-01",
+  "end": "2026-12-01",
+  "coins": "DOT,TRX,BCH,ATOM,NEAR,UNI,ETC,XLM,FIL,AAVE",
+  "dados": "extra_moedas"
+ },
+ {
+  "id": "moedas__MongeYokohama__1D",
+  "cls": "MongeYokohama",
+  "source": "/repos/gabrielweich_jesse-strategies/MongeYokohama",
+  "timeframe": "1D",
+  "start": "2018-01-01",
+  "end": "2026-12-01",
+  "coins": "DOT,TRX,BCH,ATOM,NEAR,UNI,ETC,XLM,FIL,AAVE",
+  "dados": "extra_moedas"
+ },
+ {
+  "id": "moedas__SMACrossover__4h",
+  "cls": "SMACrossover",
+  "source": "/repos/jesse-ai_example-strategies/example-strategies-master/SMACrossover",
+  "timeframe": "4h",
+  "start": "2018-01-01",
+  "end": "2026-12-01",
+  "coins": "DOT,TRX,BCH,ATOM,NEAR,UNI,ETC,XLM,FIL,AAVE",
+  "dados": "extra_moedas"
+ },
+ {
+  "id": "moedas__SMACrossover_baf67f__4h",
+  "cls": "SMACrossover",
+  "source": "/repos/jesse-ai_example-strategies/SMACrossover",
+  "timeframe": "4h",
+  "start": "2018-01-01",
+  "end": "2026-12-01",
+  "coins": "DOT,TRX,BCH,ATOM,NEAR,UNI,ETC,XLM,FIL,AAVE",
+  "dados": "extra_moedas"
+ },
+ {
+  "id": "moedas__emasharpe__1D",
+  "cls": "emasharpe",
+  "source": "/repos/ysdede_jesse_strategies/playground/position-sizing/balancer/strategies/emasharpe",
+  "timeframe": "1D",
+  "start": "2018-01-01",
+  "end": "2026-12-01",
+  "coins": "DOT,TRX,BCH,ATOM,NEAR,UNI,ETC,XLM,FIL,AAVE",
+  "dados": "extra_moedas"
+ }
+]

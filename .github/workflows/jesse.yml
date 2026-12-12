@@ -1,0 +1,69 @@
+# Runs Jesse strategy backtests listed in jobs/<lote>.json (ADR-379 of Jarvis).
+# Strategies are fetched from their original public repositories at pinned
+# commits (MIT/CC0); market data comes from this repository's release. No
+# key, account or secret is used. Results are uploaded as artifacts.
+name: jesse
+
+on:
+  workflow_dispatch:
+    inputs:
+      lote:
+        description: "Nome do arquivo em jobs/ (sem .json)"
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.read.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: read
+        run: echo "matrix=$(jq -c '{include: .}' "jobs/${{ inputs.lote }}.json")" >> "$GITHUB_OUTPUT"
+
+  run:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix: ${{ fromJson(needs.plan.outputs.matrix) }}
+    container:
+      image: python:3.12-slim
+    env:
+      JESSE_DATA: /data/binance
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ambiente
+        run: |
+          apt-get update -qq && apt-get install -y -qq git > /dev/null
+          pip install --no-cache-dir -q jesse==3.7.4 pyarrow==22.0.0 ta-lib==0.8.4 numba==0.62.1
+      - name: Dados e estratégias
+        env:
+          DATA_URL: ${{ github.server_url }}/${{ github.repository }}/releases/download/dados-v1/
+        run: |
+          python - <<'PY'
+          import os, urllib.request, zipfile, io
+          for part in "${{ matrix.dados }}".split(","):
+              data = urllib.request.urlopen(os.environ["DATA_URL"] + part + ".zip").read()
+              zipfile.ZipFile(io.BytesIO(data)).extractall("/data")
+          PY
+          mkdir -p /repos
+          while read -r repo commit; do
+            dir="/repos/$(echo "$repo" | tr '/' '_')"
+            git init -q "$dir" && git -C "$dir" fetch -q --depth 1 "https://github.com/$repo.git" "$commit" && git -C "$dir" checkout -q FETCH_HEAD
+          done < jesse/repos.txt
+      - name: Backtest
+        run: |
+          mkdir -p /results
+          python -I jesse/runner.py "${{ matrix.source }}" "${{ matrix.cls }}" "${{ matrix.timeframe }}" \
+            "${{ matrix.start }}" "${{ matrix.end }}" "${{ matrix.coins }}" "/results/${{ matrix.id }}" || true
+          cat "/results/${{ matrix.id }}/status.json" | head -40
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.id }}
+          path: /results
