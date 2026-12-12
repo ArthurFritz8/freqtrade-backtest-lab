@@ -1,0 +1,22 @@
+[
+ {
+  "id": "completo__emafilter__1D",
+  "cls": "emafilter",
+  "source": "/repos/ysdede_jesse_strategies/playground/position-sizing/balancer-and-plot/strategies/emafilter",
+  "timeframe": "1D",
+  "start": "2018-01-01",
+  "end": "2026-12-01",
+  "coins": "BTC,ETH,SOL,XRP,BNB,DOGE,ADA,AVAX,LINK,LTC",
+  "dados": "extra"
+ },
+ {
+  "id": "moedas__emafilter__1D",
+  "cls": "emafilter",
+  "source": "/repos/ysdede_jesse_strategies/playground/position-sizing/balancer-and-plot/strategies/emafilter",
+  "timeframe": "1D",
+  "start": "2018-01-01",
+  "end": "2026-12-01",
+  "coins": "DOT,TRX,BCH,ATOM,NEAR,UNI,ETC,XLM,FIL,AAVE",
+  "dados": "extra_moedas"
+ }
+]
