@@ -54,15 +54,24 @@ jobs:
           DATA_FILES: ${{ matrix.dados }}
         run: |
           python - <<'PY'
-          import os, urllib.request, zipfile, io, pathlib
+          import os, urllib.request, urllib.parse, zipfile, io, pathlib, time
+          def get(url):
+              # paths may have spaces ("SuperTrend (1).py"); retry short network drops
+              for attempt in range(4):
+                  try:
+                      return urllib.request.urlopen(url, timeout=120).read()
+                  except Exception:
+                      if attempt == 3:
+                          raise
+                      time.sleep(5 * (attempt + 1))
           for part in os.environ["DATA_FILES"].split(","):
-              data = urllib.request.urlopen(os.environ["DATA_URL"] + part + ".zip").read()
+              data = get(os.environ["DATA_URL"] + part + ".zip")
               zipfile.ZipFile(io.BytesIO(data)).extractall("/data")
           raw = "https://raw.githubusercontent.com/${{ matrix.repo }}/${{ matrix.commit }}/"
           folder = pathlib.Path("/strategy"); folder.mkdir()
           for path in "${{ matrix.arquivos }}".split(","):
               name = "${{ matrix.strategy }}.py" if path == "${{ matrix.path }}" else pathlib.Path(path).name
-              (folder / name).write_bytes(urllib.request.urlopen(raw + path).read())
+              (folder / name).write_bytes(get(raw + urllib.parse.quote(path)))
           PY
       - name: Backtest
         env:
