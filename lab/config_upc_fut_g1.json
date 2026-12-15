@@ -1,14 +1,19 @@
 {
-  "max_open_trades": 5,
-  "stake_currency": "USDT",
-  "stake_amount": 1000,
+  "fee": 0.0015,
+  "exit_pricing": {
+    "price_side": "other",
+    "use_order_book": true,
+    "order_book_top": 1
+  },
+  "tradable_balance_ratio": 0.99,
+  "datadir": "/data/binance",
   "dry_run": true,
-  "dry_run_wallet": 10000,
-  "trading_mode": "futures",
-  "margin_mode": "isolated",
+  "entry_pricing": {
+    "price_side": "other",
+    "use_order_book": true,
+    "order_book_top": 1
+  },
   "exchange": {
-    "name": "binance",
-    "key": "",
     "secret": "",
     "pair_whitelist": [
       "AAVE/USDT:USDT",
@@ -25,11 +30,25 @@
       "VET/USDT:USDT",
       "YFI/USDT:USDT"
     ],
+    "name": "binance",
+    "key": "",
     "pair_blacklist": []
   },
+  "timeframe": "1h",
   "pairlists": [
     {
       "method": "StaticPairList"
     }
-  ]
+  ],
+  "stake_amount": "unlimited",
+  "stake_currency": "USDT",
+  "trading_mode": "futures",
+  "max_open_trades": 10,
+  "internals": {
+    "process_throttle_secs": 5
+  },
+  "dataformat_ohlcv": "feather",
+  "user_data_dir": "/tmp/user_data",
+  "margin_mode": "isolated",
+  "dry_run_wallet": 10000
 }

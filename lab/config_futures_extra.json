@@ -6,8 +6,7 @@
     "order_book_top": 1
   },
   "tradable_balance_ratio": 0.99,
-  "fiat_display_currency": "",
-  "datadir": "D:\\Freqtrade-lab\\user_data\\data\\binance",
+  "datadir": "/data/binance",
   "dry_run": true,
   "entry_pricing": {
     "price_side": "other",
@@ -46,7 +45,7 @@
     "process_throttle_secs": 5
   },
   "dataformat_ohlcv": "feather",
-  "user_data_dir": "D:\\Freqtrade-lab\\user_data",
+  "user_data_dir": "/tmp/user_data",
   "margin_mode": "isolated",
   "dry_run_wallet": 10000
 }
