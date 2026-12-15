@@ -1,0 +1,35 @@
+{
+  "max_open_trades": 5,
+  "stake_currency": "USDT",
+  "stake_amount": 1000,
+  "dry_run": true,
+  "dry_run_wallet": 10000,
+  "trading_mode": "futures",
+  "margin_mode": "isolated",
+  "exchange": {
+    "name": "binance",
+    "key": "",
+    "secret": "",
+    "pair_whitelist": [
+      "ADA/USDT:USDT",
+      "AR/USDT:USDT",
+      "BCH/USDT:USDT",
+      "CHR/USDT:USDT",
+      "DOGE/USDT:USDT",
+      "ETC/USDT:USDT",
+      "ICP/USDT:USDT",
+      "KSM/USDT:USDT",
+      "NEAR/USDT:USDT",
+      "RVN/USDT:USDT",
+      "STORJ/USDT:USDT",
+      "WOO/USDT:USDT",
+      "ZEC/USDT:USDT"
+    ],
+    "pair_blacklist": []
+  },
+  "pairlists": [
+    {
+      "method": "StaticPairList"
+    }
+  ]
+}
